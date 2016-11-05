@@ -7,4 +7,4 @@ Now it's time to code.
 Disbot bot = new Disbot(token);
 ```
 
-Your bot is ready! Let's [add some commands](./Commands).
+Your bot is ready! Let's [add some commands](./Commands-and-permissions).
