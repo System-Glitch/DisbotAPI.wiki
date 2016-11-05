@@ -35,6 +35,30 @@ Once you're done with the executor, you need to assign it to your **Command**.
 demoCommand.setExecutor(new DemoExecutor(bot));
 ```
 
+Finally, you need to register your command through the **CommandManager**.
+
 ##CommandManager
+
+You can get the **CommandManager** thanks to your **Disbot** instance.
+```java
+bot.getCommandManager();
+```
+
+In order to register a command, simply call the *registerCommand()* and pass your **Command** object as parameter.
+```java
+bot.getCommandManager().registerCommand(demoCommand);
+```
+
+You can change the **command prefix** from the **CommandManager**. The maximum length is 16 character. Spaces and special characters are allowed. **Case sensitive**. It is recommended to oveeride the default prefix in order to avoir conflicts with other bots.
+```java
+bot.getCommandManager().setCommandPrefix("prefix");
+```
+
+When a user uses a command that doesn't exists (or not registered), a message saying that the command is unknown will be sent. You can override the default message.
+```java
+bot.getCommandManager().setUnknownCommandMessage("Unknown command: <!cmd>");
+```
+
+The **<!cmd>** tag works here aswell.
 
 ##Permissions
