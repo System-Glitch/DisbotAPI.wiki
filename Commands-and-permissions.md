@@ -62,3 +62,5 @@ bot.getCommandManager().setUnknownCommandMessage("Unknown command: <!cmd>");
 The **<!cmd>** tag works here aswell.
 
 ##Permissions
+
+TODO
