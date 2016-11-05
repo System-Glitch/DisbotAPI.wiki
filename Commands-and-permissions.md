@@ -28,7 +28,7 @@ The *onCommand()* method should return false if the command is not correctly use
 ```java
 demoCommand.setUsageMessage("**<!cmd> usage**: &demo args");
 ```
-*Note: you can use the [Discord markdown](https://support.discordapp.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) in messages. You can also use the tag **<!cmd>** which will be replaced by the command name in the final message.*
+_Note: you can use the [Discord markdown](https://support.discordapp.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) in messages. You can also use the tag **<!cmd>** which will be replaced by the command name in the final message._
 
 Once you're done with the executor, you need to assign it to your **Command**.
 ```java
