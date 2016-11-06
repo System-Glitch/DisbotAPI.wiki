@@ -63,4 +63,12 @@ The **<!cmd>** tag works here aswell.
 
 ##Permissions
 
-TODO
+By default, everyone can use commands. But you can set permissions on your commands in order to manage the access to the users.
+```java
+demoCommand.setPermission("permission.node");
+```
+
+By default, users have no permissions. You can create **super users** who will have **all** permissions.
+```java
+bot.addSuperUser(user);
+```
