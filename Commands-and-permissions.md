@@ -94,4 +94,4 @@ discordUser.removePermission("permission.node");
 discordUser.hasPermission("permission.node");
 ```
 
-You know everything about permissions! Now, let's move on to the [metadata](./Users).
+You know everything about permissions! Now, let's move on to the [metadata](./Users#metadata).
