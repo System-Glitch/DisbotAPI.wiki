@@ -76,3 +76,5 @@ bot.addSuperUser(user);
 There is a built-in command allowing to manage permissions easily: `perm [add|remove|clear] [@user] [permission]`
 
 This command requires a permission named *"permissions"*. Of course, super users can use it.
+
+**Remember**, permissions are guild relative. If the bot is in two guilds or more at once and a user is part of these guilds, his permissions will be different on each guild! However, super users have all permissions on all guilds.
