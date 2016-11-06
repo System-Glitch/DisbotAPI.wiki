@@ -72,3 +72,5 @@ By default, users have no permissions. You can create **super users** who will h
 ```java
 bot.addSuperUser(user);
 ```
+
+*To complete*
