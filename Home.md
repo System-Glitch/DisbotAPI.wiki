@@ -6,7 +6,7 @@ Welcome to the DisbotAPI wiki!
   * [CommandManager](./Commands-and-permissions#commandmanager)
   * [Permissions](./Commands-and-permissions#permissions)
 * [**Users**](./Users)
-  * UserManager
-  * Metadata
+  * [UserManager](./Users#usermanager)
+  * [Metadata](./Users#metadata)
 * [**Events**](./Events)
 
