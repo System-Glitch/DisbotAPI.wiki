@@ -75,4 +75,4 @@ bot.addSuperUser(user);
 
 There is a built-in command allowing to manage permissions easily: `perm [add|remove|clear] [@user] [permission]`
 
-This command requires a permission named *"permissions"*.
+This command requires a permission named *"permissions"*. Of course, super users can use it.
