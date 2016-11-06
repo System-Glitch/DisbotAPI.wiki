@@ -78,3 +78,20 @@ There is a built-in command allowing to manage permissions easily: `perm [add|re
 This command requires a permission named *"permissions"*. Of course, super users can use it.
 
 **Remember**, permissions are guild relative. If the bot is in two guilds or more at once and a user is part of these guilds, his permissions will be different on each guild! However, super users have all permissions on all guilds.
+
+If you want to manage permissions in your code, you need to use **DiscordUser** objects. You can get them from the **UserManager**.
+```java
+bot.getUserManager().getDiscordUser(guild, user);
+//OR
+bot.getUserManager().getDiscorduserById(guild, user);
+```
+*Note: because permissions and metadata are guild relative, you need to give a guild as argument when getting a user.*
+
+Once you have your *DiscordUser*, you can start working with its permissions. There are three methods:
+```java
+discordUser.addPermission("permission.node");
+discordUser.removePermission("permission.node");
+discordUser.hasPermission("permission.node");
+```
+
+You know everything about permissions! Now, let's move on to the [metadata](./Users).
