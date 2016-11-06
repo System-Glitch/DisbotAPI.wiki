@@ -73,4 +73,6 @@ By default, users have no permissions. You can create **super users** who will h
 bot.addSuperUser(user);
 ```
 
-*To complete*
+There is a built-in command allowing to manage permissions easily: `perm [add|remove|clear] [@user] [permission]`
+
+This command requires a permission named *"permissions"*.
