@@ -15,4 +15,18 @@ bot.getUserManager().getDiscorduserById(guild, user);
 ```
 _Note : guild and user being respectively instances of JDA **Guild** and **User**._
 
+You can now edit a user permissions from **DiscordUser**. Remember that a **DiscordUser** is Guild-relative so these modifications will only take account for the guild you got the instance from. There are three methods:
+```java
+discordUser.addPermission("permission.node");
+discordUser.removePermission("permission.node");
+discordUser.hasPermission("permission.node");
+```
+
+In order to add, edit or remove metadata from a user, use **UserData**.
+
 ##Metadata
+
+You can get the **UserData** attached to a user from its **DiscordUser** instance. Remember that metadata are also guild-relative.
+```java
+discordUser.getuserData();
+```
