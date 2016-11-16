@@ -13,6 +13,6 @@ bot.getUserManager().getDiscordUser(guild, user);
 //OR
 bot.getUserManager().getDiscorduserById(guild, user);
 ```
-*Note : guild and user being respectively instances of JDA **Guild** and **User**.*
+_Note : guild and user being respectively instances of JDA **Guild** and **User**._
 
 ##Metadata
