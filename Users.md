@@ -31,7 +31,7 @@ You can get the **UserData** attached to a user from its **DiscordUser** instanc
 discordUser.getuserData();
 ```
 
-**UserData** basically holds a bunch of getter and setter for the different data types. Metadata work with a key/value system so you can use it like a HashMap.
+**UserData** basically holds a bunch of getter and setter for the different data types. Metadata work with a key/value system so you can use it like a HashMap. If the key already exists, the value will be overriden.
 ```java
 data.setString("key", "value");
 data.setInt("key" , 42);
@@ -44,4 +44,15 @@ data.getString("key");
 data.getBoolean("key");
 data.getShort("key");
 //...
+```
+If the value doesn't exists, default values are returned:
+* String: null
+* Numbers: -1
+* float and double: NaN
+
+You can remove a value using `data.remove("key");`
+
+Finally, you get check if a value exists:
+```java
+data.hasKey("key");
 ```
