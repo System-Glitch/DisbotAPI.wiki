@@ -30,3 +30,18 @@ You can get the **UserData** attached to a user from its **DiscordUser** instanc
 ```java
 discordUser.getuserData();
 ```
+
+**UserData** basically holds a bunch of getter and setter for the different data types. Metadata work with a key/value system so you can use it like a HashMap.
+```java
+data.setString("key", "value");
+data.setInt("key" , 42);
+//...
+```
+
+When you want to get a value, you need to specify a key and ensure that the type is correct or an exception will be thrown.
+```java
+data.getString("key");
+data.getBoolean("key");
+data.getShort("key");
+//...
+```
