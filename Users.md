@@ -28,7 +28,7 @@ In order to add, edit or remove metadata from a user, use **UserData**.
 
 You can get the **UserData** attached to a user from its **DiscordUser** instance. Remember that metadata are also guild-relative.
 ```java
-discordUser.getuserData();
+discordUser.getUserData();
 ```
 
 **UserData** basically holds a bunch of getter and setter for the different data types. Metadata work with a key/value system so you can use it like a HashMap. If the key already exists, the value will be overriden.
