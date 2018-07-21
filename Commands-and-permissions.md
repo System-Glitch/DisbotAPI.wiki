@@ -1,6 +1,6 @@
 Commands are triggered by users on the Discord channel by using a prefix, a command name and possibly arguments.
 
-##Creating a command
+## Creating a command
 
 To create a command, you need two objects: a **Command** and a **CommandExecutor**.
 ```java
@@ -37,7 +37,7 @@ demoCommand.setExecutor(new DemoExecutor(bot));
 
 Finally, you need to register your command through the **CommandManager**.
 
-##CommandManager
+## CommandManager
 
 You can get the **CommandManager** thanks to your **Disbot** instance.
 ```java
@@ -61,7 +61,7 @@ bot.getCommandManager().setUnknownCommandMessage("Unknown command: <!cmd>");
 
 The **<!cmd>** tag works here aswell.
 
-##Permissions
+## Permissions
 
 By default, everyone can use commands. But you can set permissions on your commands in order to manage the access to the users.
 ```java
